@@ -1,0 +1,6 @@
+repository = "https://github.com/jund-fauz/openidea-open-in-other-editor"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/jund-fauz/openidea-open-in-other-editor/releases/download/v0.2.0/jund-fauz.open-in-other-editor-0.2.0.oiplugin"
+sha256 = "f44b66116c2b97d195fb05b466de8dc8c6e3b3a20fb9cb527cd0ef57a0fd4f49"

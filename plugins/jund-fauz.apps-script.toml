@@ -1,0 +1,6 @@
+repository = "https://github.com/jund-fauz/openidea-apps-script-plugin"
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/jund-fauz/openidea-apps-script-plugin/releases/download/v0.5.0/jund-fauz.apps-script-0.5.0.oiplugin"
+sha256 = "0d807a639e8c1ee35783b93c59f129d54043d31c6ba246dcae0821d82dfac757"
